@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+</head>
+<body>
+    
+    <div class="container w-vh h-screen bg-red-100">
+        <header class="w-[90%] xl:h-[20%] h-[15%] m-auto bg-white shadow-lg xl:p-[40px] p-[20px] xl:w-[95%] flex justify-between">
+            <div class="logoName flex gap-[10px] items-center">
+                <img class="xl:w-[70px] xl:h-[70px] rounded-[50%] w-[40px] h-[40px]" src="image/logo_bacII.png" alt="">
+                <h1 class="text-[25px] font-bold">KWI BacII</h1>
+            </div>
+            <div class="icon flex items-center">
+                <i class="fa-solid fa-book xl:text-[50px] text-[20px]"></i>
+            </div>
+        </header>
+
+        <section class="w-full xl:h-[65%] h-[75%] xl:flex">
+            <div class="banner xl:w-[50%] xl:h-[100%] xl:flex xl:justify-center xl:items-center w-full h-[60%] mt-[20px] flex justify-center w-full ">
+                <div class="slide w-[80%] h-[80%] rounded-[40px] overflow-hidden">
+                    <div class="swiper w-full h-[100%]">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide bg-red-300 flex items-center justify-center text-xl"><img class="w-[100%] h-[100%]  object-cover bg-cover" src="image/A1.png" alt=""></div>
+                            <div class="swiper-slide bg-blue-300 flex items-center justify-center text-xl"><img class="w-full h-[100%] overflow-hidden object-cover" src="image/A.png" alt=""></div>
+                            <div class="swiper-slide bg-green-300 flex items-center justify-center text-xl">Slide 3</div>
+                        </div>
+
+                        <!-- Pagination (dots) -->
+                        <div class="swiper-pagination"></div>
+
+                        <!-- Arrows -->
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="btn xl:w-[50%] xl:h-[100%] xl:w-[50%] xl:h-[100%] xl:flex xl:justify-center xl:items-center">
+                <div class="btn-child xl:w-[80%] xl:h-[80%] w-[100%] h-[100%] flex items-center justify-center m-auto">
+                   <div class="btn-btn xl:w-[380px] xl:h-[150px] xl:grid xl:grid-cols-2 xl:gap-4 w-[90%] h-full flex flex-col gap-4 justify-center items-center">
+                        <button class="xl:w-[180px] xl:px-[30px] xl:py-[20px] xl:bg-gray-500 xl:rounded-lg w-full rounded-lg text-white font-bold bg-gray-500 hover:bg-gray-400 cursor-pointer px-2 py-2" id="btn_v">វិទ្យាសាស្រ្ត</button>
+                        <button class="xl:w-[180px] xl:px-[30px] xl:py-[20px] xl:bg-gray-500 xl:rounded-lg w-full rounded-lg text-white font-bold bg-gray-500 hover:bg-gray-400 cursor-pointer px-2 py-2">វិទ្យាសាស្រ្ត សង្គម</button>
+                        <button class="xl:w-[180px] xl:px-[30px] xl:py-[20px] xl:bg-gray-500 xl:rounded-lg w-full rounded-lg text-white font-bold bg-gray-500 hover:bg-gray-400 cursor-pointer px-2 py-2">វិញ្ញាសារ</button>
+                   </div>
+                </div>
+            </div>
+        </section>
+        
+        <footer class="w-full bg-black xl:h-[15%] h-[10%]">
+            <div class="btn w-[80%] h-[100%] m-auto xl:flex xl:justify-center xl:gap-[30px] flex gap-[20px]">
+                <button class="flex h-[100%] items-center">
+                    <i class="fa-brands fa-facebook text-white xl:text-[30px] text-[18px]"></i>
+                    <p class="text-white">:Facebook</p>
+                </button>
+                <button class="flex h-[100%] items-center">
+                    <i class="fa-brands fa-youtube text-white xl:text-[30px] text-[18px]"></i>
+                    <p class="text-white">:Youtube</p>
+                </button>
+                <button class="flex h-[100%] items-center">
+                    <i class="fa-brands fa-github text-white xl:text-[30px] text-[18px]"></i>
+                    <p class="text-white">:Facebook</p>
+                </button>
+            </div>
+        </footer>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        const swiper = new Swiper(".swiper", {
+            loop: true,
+            pagination: { el: ".swiper-pagination" },
+            navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+            },
+        });
+
+        const btn_v=document.getElementById('btn_v');
+        btn_v.addEventListener('click',function(){
+            
+        })
+
+
+    </script>
+    
+    
+
+</body>
+</html>
